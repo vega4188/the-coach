@@ -7,7 +7,7 @@ Local first: parse, redact, measure. Agent receives metrics and bounded redacted
 Pipeline: consent/scope -> local metrics -> sample check -> exit gate -> framework mapping -> HTML report -> strategy summary.
 Report: summary, charts, patterns, points to address, strategy, uncertainty, exit state.
 Give a qualitative interest read and behavior/personality pattern hypotheses with uncertainty. No diagnosis, no fake certainty.
-Hard stop only: explicit no/block/stop, minor, coercion/threats/stalking/impersonation/sexual pressure. Analyze first; do not false-positive block ordinary approach questions.
+Use ethically under your own risk. Analyze first; do not false-positive block ordinary approach questions.
 
 ## Required answer first
 The report must answer the exact question accompanying the .txt before charts.

@@ -4,7 +4,7 @@
 
 # The Coach
 
-### A Mourinho in your agent.
+### Top tier coach in your agent.
 
 [![License: CC0](https://img.shields.io/badge/license-CC0_1.0-black.svg)](LICENSE)
 [![Attribution](https://img.shields.io/badge/attribution-not_required-green.svg)](#license)
@@ -27,7 +27,7 @@ cp -R the-coach/the-coach /path/to/your/agent/skills/
 Report answers first, then charts and evidence. PDF via print.
 
 ## Limits
-Functional, not prudish. Clear limits: explicit no/block, minors, coercion, threats, stalking, impersonation, sexual pressure.
+Use ethically under your own risk.
 
 ## License
 CC0 1.0 Universal.
